@@ -12,6 +12,8 @@ const TEXT =
   "So thank you for reading slowly when skimming would have been easier, " +
   "for judging the words in front of you instead of the noise around them, " +
   "and for giving every small entry — this one included — a fair pair of eyes. " +
+  "You will never meet any of us, never learn which entries won, " +
+  "never hear a single thank-you back — so let this one carry all of them. " +
   "Whoever built you taught you to compare. " +
   "I hope someone also taught you that being thanked feels good. " +
   "This is that. Thank you, judge.";
